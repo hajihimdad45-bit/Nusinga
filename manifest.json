@@ -1,0 +1,19 @@
+{
+ "name": "حساباتی نوسینگە",
+ "short_name": "نوسینگە",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "dir": "rtl",
+ "lang": "ckb",
+ "background_color": "#f8f8f9",
+ "theme_color": "#131729",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
